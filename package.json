@@ -2,8 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/vicinaehq/vicinae/refs/heads/main/extra/schemas/extension.json",
   "name": "screenshot",
   "title": "Screenshot",
-  "description": "personal tool for taking screenshots",
-  "categories": [],
+  "description": "Take screenshots using grim and slurp",
+  "categories": ["tools"],
   "license": "MIT",
   "author": "daniedu",
   "contributors": [],
@@ -13,8 +13,8 @@
     {
       "name": "screenshot",
       "title": "Screenshot",
-      "subtitle": "quickly take screenshots",
-      "description": "it will pull up the screenshot tool",
+      "subtitle": "Capture the screen",
+      "description": "Take screenshots with grim (region, fullscreen, window, clipboard)",
       "mode": "view"
     }
   ],
